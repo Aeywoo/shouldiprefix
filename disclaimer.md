@@ -11,13 +11,13 @@ description: One should decide for oneself what new CSS features to prefix
 
 The advice on this little one-pager here will be wrong. It will contain (syntax) errors and will be outdated sometimes. I _hope_ to avoid this as much as possible and I'll _try_ to keep the information correct and up-to-date but I will not manage to do this 100%. This is why I need your [help](https://github.com/davidhund/shouldiprefix/). I also need you to think for yourself (see under 'Opinionated').
 
-There are so many super-valuable resources online! Things like [CSS3 Please](http://css3please.com/), [can I use](http://caniuse.com) and [HTML5 Please](http://html5please.com). But these also will be outdated and incorrect at times. For this reason I decided to focus this page on a _tiny subset_ of stuff: prefixes for newer CSS features.
+There are so many super-valuable resources online! Things like [CSS3 Please](https://css3please.com/), [can I use](https://caniuse.com) and [HTML5 Please](https://html5please.com). But these also will be outdated and incorrect at times. For this reason I decided to focus this page on a _tiny subset_ of stuff: prefixes for newer CSS features.
 
 ### Autoprefixer
 
-You should definitely take a look at [Autoprefixer](https://github.com/postcss/autoprefixer): it parses your CSS and adds vendor prefixes to CSS rules using values from [Can I Use](http://caniuse.com/). Like Magic!
+You should definitely take a look at [Autoprefixer](https://github.com/postcss/autoprefixer): it parses your CSS and adds vendor prefixes to CSS rules using values from [Can I Use](https://caniuse.com/). Like Magic!
 
-If you are looking for _cross browser CSS3 rules_ you should probably take a look at [CSS3 Please](http://css3please.com/), this page simply attempts to list the prefixes (if any) for newer CSS features in modern browser.
+If you are looking for _cross browser CSS3 rules_ you should probably take a look at [CSS3 Please](https://css3please.com/), this page simply attempts to list the prefixes (if any) for newer CSS features in modern browser.
 
 ## Opinionated
 
@@ -29,7 +29,7 @@ With Opera adopting the WebKit rendering engine I have/will exclude `-o-` from t
 
 ## Just use XYZ!
 
-Yes, I know jQuery can probably handle your prefix-needs ;) But I've found that even really cool tools such as [Compass](http://compass-style.org/) and [Bourbon](https://github.com/thoughtbot/bourbon) and [Prefixfree](http://lea.verou.me/prefixfree/) etc. are sometimes out-of-date. And some of us maintain our own mixin libraries or do not want to rely on Javascript.
+Yes, I know jQuery can probably handle your prefix-needs ;) But I've found that even really cool tools such as [Compass](https://compass-style.org/) and [Bourbon](https://github.com/thoughtbot/bourbon) and [Prefixfree](https://lea.verou.me/prefixfree/) etc. are sometimes out-of-date. And some of us maintain our own mixin libraries or do not want to rely on Javascript.
 
 ## Why do you hate crossbrowser CSS (IE)!?
 
@@ -49,4 +49,4 @@ Sure. That's like 'your opinion' :) Whatever. Dealing with prefixes is still a r
 
 ## Feedback?
 
-Thanks! If you have any thoughts or just want to say this is a nice (or lame) idea, holla [@valuedstandards](http://twitter.com/valuedstandards) — [Go back to the list](/)
+Thanks! If you have any thoughts or just want to say this is a nice (or lame) idea, holla [@valuedstandards](https://twitter.com/valuedstandards) — [Go back to the list](/)

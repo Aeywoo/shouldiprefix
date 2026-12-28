@@ -1,32 +1,32 @@
-$cl_white:        #FFF;
-$cl_black:        #222;
-$cl_link:         #069;
-$cl_link_hover:   #066;
+$cl_white:		#FFF;
+$cl_black:		#222;
+$cl_link:		#069;
+$cl_link_hover:	#066;
 
-$cl_prefix_false:  #CF9;
-$cl_prefix_true: #DDF7FF;
+$cl_prefix_false:	#CF9;
+$cl_prefix_true:	#DDF7FF;
 
 @mixin linear-gradient($from, $to) {
 	background-image: -webkit-gradient(linear, left top, left bottom, from($from), to($to));
-	background-image: -webkit-linear-gradient(top,       $from 0%, $to 100%);
-	background-image:    -moz-linear-gradient(top,       $from 0%, $to 100%);
-	background-image:      -o-linear-gradient(top,       $from 0%, $to 100%);
-	background-image:         linear-gradient(to bottom, $from 0%, $to 100%);
+	background-image: -webkit-linear-gradient(top,		 $from 0%, $to 100%);
+	background-image:	 -moz-linear-gradient(top,		 $from 0%, $to 100%);
+	background-image:	   -o-linear-gradient(top,		 $from 0%, $to 100%);
+	background-image:		  linear-gradient(to bottom, $from 0%, $to 100%);
 }
 
 * {
  	-webkit-box-sizing: border-box;
  	   -moz-box-sizing: border-box;
- 	        box-sizing: border-box;
+			box-sizing: border-box;
  }
 
  html {
 	overflow-y: scroll;
- 	-webkit-hyphens: auto;
-       -moz-hyphens: auto;
-	    -ms-hyphens: auto;
-	     -o-hyphens: auto;
-	        hyphens: auto;
+	-webkit-hyphens: auto;
+	   -moz-hyphens: auto;
+		-ms-hyphens: auto;
+		 -o-hyphens: auto;
+			hyphens: auto;
 
 	/* https://necolas.github.io/normalize.css/2.0.1/normalize.css */
 	-webkit-text-size-adjust: 100%;

@@ -18,10 +18,10 @@ prefixed: false
 }
 </code></pre>
 	<footer class="feature__footer">
-		<a href="http://caniuse.com/pointer-events">Browser support</a> 
-		<a href="http://html5please.com/#pointer events">Usage advice</a> 
-		<a href="http://robertnyman.com/2010/03/22/css-pointer-events-to-allow-clicks-on-underlying-elements/">More info</a> 
-		<a href="https://github.com/davidhund/shouldiprefix/blob/master/_posts/{{page.date | date: "%Y-%m-%d"}}-{{page.title}}.md">Edit this</a> 
+		<a href="https://caniuse.com/pointer-events">Browser support</a> 
+		<a href="https://html5please.com/#pointer events">Usage advice</a> 
+		<a href="https://robertnyman.com/2010/03/22/css-pointer-events-to-allow-clicks-on-underlying-elements/">More info</a> 
+		<a href="https://github.com/aeywoo/shouldiprefix/blob/gh-pages/_posts/{{page.date | date: "%Y-%m-%d"}}-{{page.title}}.md">Edit this</a> 
 		<span class="feature__prefix">{{page.prefixed}}</span>
 	</footer>
 </article>

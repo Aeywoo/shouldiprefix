@@ -21,7 +21,7 @@ prefixed: true
 		<a href="http://caniuse.com/css-reflections">Browser support</a> 
 		<a href="http://html5please.com/#box-reflection">Usage advice</a> 
 		<a href="https://www.webkit.org/blog/182/css-reflections/">More info</a> 
-		<a href="https://github.com/davidhund/shouldiprefix/blob/master/_posts/{{page.date | date: "%Y-%m-%d"}}-{{page.title}}.md">Edit this</a> 
+		<a href="https://github.com/aeywoo/shouldiprefix/blob/gh-pages/_posts/{{page.date | date: "%Y-%m-%d"}}-{{page.title}}.md">Edit this</a> 
 		<span class="feature__prefix">{{page.prefixed}}</span>
 	</footer>
 </article>

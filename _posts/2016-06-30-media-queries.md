@@ -14,18 +14,18 @@ prefixed: false
 <pre class="feature__code"><code>
   /*
   Wide support except for < IE9
-  - Make sure to (almost always) build 'mobile first': http://vlst.nl/x/e3
+  - Make sure to (almost always) build 'mobile first': https://vlst.nl/x/e3
   - Build _logical_ minor/major breakpoints, not 'device width' breakpoints 
-  - Make sure to think about using EM's: http://vlst.nl/x/e4
+  - Make sure to think about using EM's: https://vlst.nl/x/e4
   */
   @media all and (min-width: 35em) {
     ...
   }
 </code></pre>
 	<footer class="feature__footer">
-		<a href="http://caniuse.com/css-mediaqueries">Browser support</a> 
-		<a href="http://html5please.com/#media queries">Usage advice</a> 
-		<a href="https://github.com/davidhund/shouldiprefix/blob/master/_posts/{{page.date | date: "%Y-%m-%d"}}-{{page.title}}.md">Edit this</a> 
+		<a href="https://caniuse.com/css-mediaqueries">Browser support</a> 
+		<a href="https://html5please.com/#media queries">Usage advice</a> 
+		<a href="https://github.com/aeywoo/shouldiprefix/blob/gh-pages/_posts/{{page.date | date: "%Y-%m-%d"}}-{{page.title}}.md">Edit this</a> 
 		<span class="feature__prefix">{{page.prefixed}}</span>
 	</footer>
 </article>
