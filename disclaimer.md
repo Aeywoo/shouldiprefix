@@ -9,7 +9,7 @@ description: One should decide for oneself what new CSS features to prefix
 
 ## '{{page.title}}'
 
-The advice on this little one-pager here will be wrong. It will contain (syntax) errors and will be outdated sometimes. I _hope_ to avoid this as much as possible and I'll _try_ to keep the information correct and up-to-date but I will not manage to do this 100%. This is why I need your [help](https://github.com/davidhund/shouldiprefix/). I also need you to think for yourself (see under 'Opinionated').
+The advice on this little one-pager here will be wrong. It will contain (syntax) errors and will be outdated sometimes. I _hope_ to avoid this as much as possible and I'll _try_ to keep the information correct and up-to-date but I will not manage to do this 100%. This is why I need your [help](https://github.com/aeywoo/shouldiprefix/). I also need you to think for yourself (see under 'Opinionated').
 
 There are so many super-valuable resources online! Things like [CSS3 Please](https://css3please.com/), [can I use](https://caniuse.com) and [HTML5 Please](https://html5please.com). But these also will be outdated and incorrect at times. For this reason I decided to focus this page on a _tiny subset_ of stuff: prefixes for newer CSS features.
 
@@ -21,7 +21,7 @@ If you are looking for _cross browser CSS3 rules_ you should probably take a loo
 
 ## Opinionated
 
-Obviously, _to prefix or not to prefix_ is **your own responsability**. You _should_ take the visitors of _your_ site into account. The stats that matter are those of _your_ site.
+Obviously, _to prefix or not to prefix_ is **your own responsibility**. You _should_ take the visitors of _your_ site into account. The stats that matter are those of _your_ site.
 
 I have chosen to take a 'progressive' approach: when a browser 'three versions back' still requires a prefix I will include it. If it is older I exclude that prefix.
 
@@ -49,4 +49,4 @@ Sure. That's like 'your opinion' :) Whatever. Dealing with prefixes is still a r
 
 ## Feedback?
 
-Thanks! If you have any thoughts or just want to say this is a nice (or lame) idea, holla [@valuedstandards](https://twitter.com/valuedstandards) — [Go back to the list](/)
+Thanks! If you have any thoughts or just want to say this is a nice (or lame) idea, holla [@aeywoo](https://bsky.app/profile/aeywoo.com) — [Go back to the list](/)
