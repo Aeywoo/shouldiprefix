@@ -25,19 +25,6 @@
         }
     }
 
-    // Init Toggling action
-    var $headings = $('.feature__header'),
-        toggleCls = "is-collapsed",
-        clickCls  = "is-clickable",
-        activeCls = "is-active",
-        $search   = $('.search'),
-        st;
-    $headings.addClass(clickCls).parent().toggleClass(toggleCls);
-    $headings.click(function(){
-        var $parent = $(this).parent().toggleClass(toggleCls);
-        location.hash = $parent.attr('id');
-    });
-
     // List Magix
     var options = {
         valueNames: [ 'feature__header', 'feature__description', 'feature__prefix' ]
@@ -55,6 +42,19 @@
     filterCallbacks['filter-prefixless'] = function(item) {
         return item.values().feature__prefix === "false";
     };
+
+    // Init Toggling action
+    var $headings = $('.feature__header'),
+        toggleCls = "is-collapsed",
+        clickCls  = "is-clickable",
+        activeCls = "is-active",
+        $search   = $('.search'),
+        st;
+    $headings.addClass(clickCls).parent().toggleClass(toggleCls);
+    $headings.click(function(){
+        var $parent = $(this).parent().toggleClass(toggleCls);
+        location.hash = $parent.attr('id');
+    });
 
     $('.filter').on('click', function() {
         $(this)
